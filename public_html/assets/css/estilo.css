@@ -1,0 +1,36 @@
+body {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+.banner {
+    background-image: url("../img/banner.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    padding-left: 4rem;
+}
+
+.producto img {
+    max-width: 70vh;
+    height: auto;
+}
+
+.banner h1 {
+    font-size: 3rem;
+    color: #fff;
+    font-weight: 600;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.banner p {
+    font-size: 1.5rem;
+    color: #fff;
+}
+
+.banner h6{
+    font-size: 1rem;
+    color: #051c68;
+}
